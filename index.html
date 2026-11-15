@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>Slide Swipe Carousel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Slide Swipe Carousel</h1>
+
+    <section class="carousel" aria-label="Featured slides">
+      <div class="progress-track"><span id="progressBar"></span></div>
+
+      <div class="slides-viewport" id="slidesViewport">
+        <div class="slides" id="slides">
+          <article class="slide creative">
+            <div class="slide-content">
+              <div class="slide-number">01 / 05</div>
+              <h2>Creative</h2>
+              <p>Create beautiful interactive experiences with smooth swipe transitions.</p>
+            </div>
+          </article>
+
+          <article class="slide design">
+            <div class="slide-content">
+              <div class="slide-number">02 / 05</div>
+              <h2>Design</h2>
+              <p>Modern layouts combined with elegant animations and responsive controls.</p>
+            </div>
+          </article>
+
+          <article class="slide technology">
+            <div class="slide-content">
+              <div class="slide-number">03 / 05</div>
+              <h2>Technology</h2>
+              <p>Built using HTML, CSS and JavaScript.</p>
+            </div>
+          </article>
+
+          <article class="slide innovation">
+            <div class="slide-content">
+              <div class="slide-number">04 / 05</div>
+              <h2>Innovation</h2>
+              <p>Drag and swipe to explore what your finger can imagine.</p>
+            </div>
+          </article>
+
+          <article class="slide experience">
+            <div class="slide-content">
+              <div class="slide-number">05 / 05</div>
+              <h2>Experience</h2>
+              <p>Enjoy smooth navigation with rich colors and animated transitions.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <button class="nav prev" id="prevBtn" type="button" aria-label="Previous slide">‹</button>
+      <button class="nav next" id="nextBtn" type="button" aria-label="Next slide">›</button>
+
+      <div class="pagination" id="pagination" aria-label="Choose slide">
+        <button class="dot active" data-index="0" aria-label="Go to slide 1"></button>
+        <button class="dot" data-index="1" aria-label="Go to slide 2"></button>
+        <button class="dot" data-index="2" aria-label="Go to slide 3"></button>
+        <button class="dot" data-index="3" aria-label="Go to slide 4"></button>
+        <button class="dot" data-index="4" aria-label="Go to slide 5"></button>
+      </div>
+    </section>
+
+    <p class="helper">Swipe, drag, or use the arrows to explore</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
